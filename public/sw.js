@@ -1,5 +1,5 @@
 // Network first, so updates arrive; the saved copy is used when offline. Only this site's own files pass through here.
-const C = 'budget-2', CONF = '/__/firebase/init.json', FILES = ['./', 'cloud.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
+const C = 'budget-3', CONF = '/__/firebase/init.json', FILES = ['./', 'cloud.js', 'manifest.webmanifest', 'app-192.png', 'app-512.png', 'app-180.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== C).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
