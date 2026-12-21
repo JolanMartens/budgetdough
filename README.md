@@ -15,6 +15,9 @@ Needs Node.js. In this folder:
 
 This uploads the app and the rules that keep each account's data private. Open the Hosting URL it prints on each phone and add it to the home screen.
 
+## Updates
+Every push to `main` puts the app online by itself (GitHub Actions). Only after a change to `firestore.rules` you need to run the deploy command above.
+
 ## Good to know
 - The app goes to https://budgetdough.web.app. That name is set as `site` in `firebase.json`.
 - Without steps 2 to 4 the app may still open, but it won't log in or sync.
